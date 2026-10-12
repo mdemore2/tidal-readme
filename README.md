@@ -31,15 +31,15 @@ Get these using `init_auth.py`:
 
 ### Last month
 
-![Last Month](https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokZTJlODJjNTMvZDVmOC80ODU2L2E3ZTMvZTY5MjNhYWViZTNlIhBNeSBNb3N0IExpc3RlbmVkIgZBVUdVU1QqByNBOEY3QzIwBA?token=4be570d8d83a4e9638116e5d06a548c6fa6e054b)
+![Last Month](https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokN2E1NDQwNmYvYTBjZi80MTZjLzhiYjAvMjgyZjFkOTU2Njg1IhBNeSBNb3N0IExpc3RlbmVkIglTRVBURU1CRVIqByNDQkFERkYwBA?token=a41588e78510574717b68e72624047cbd365d5db)
 
 | Track | Artist |
 | :-: | :-: |
-| Mega Circuit | Japanese Breakfast |
-| Add Up My Love | Clairo |
-| Sad Disco | Flipturn |
-| Brian's Movie | Peach Pit |
-| Mantis | Courtney Barnett |
+| When A Good Man Cries | Cmat |
+| Toro | Remi Wolf |
+| The Jamie Oliver Petrol Station | Cmat |
+| EURO-COUNTRY | Cmat |
+| Lemon | Still Woozy |
 
 
 ### Last year

@@ -31,15 +31,15 @@ Get these using `init_auth.py`:
 
 ### Last month
 
-![Last Month](https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokN2E1NDQwNmYvYTBjZi80MTZjLzhiYjAvMjgyZjFkOTU2Njg1IhBNeSBNb3N0IExpc3RlbmVkIglTRVBURU1CRVIqByNDQkFERkYwBA?token=a41588e78510574717b68e72624047cbd365d5db)
+![Last Month](https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokMmIyMWU0YzAvODU5Zi80NjQ4L2JkZDMvZTQwMWM1YTRjMWY1IhBNeSBNb3N0IExpc3RlbmVkIgdPQ1RPQkVSKgcjQ0JBREZGMAQ?token=339fd50ac780066e9a9b136eec12e655b742b814)
 
 | Track | Artist |
 | :-: | :-: |
-| When A Good Man Cries | Cmat |
-| Toro | Remi Wolf |
-| The Jamie Oliver Petrol Station | Cmat |
-| EURO-COUNTRY | Cmat |
-| Lemon | Still Woozy |
+| Listen2me | Foxwarren |
+| After The Earthquake | Alvvays |
+| Marianne | Fontaines D.C. |
+| Javelin | Kevin Morby |
+| You Think You Know | Ligeia |
 
 
 ### Last year

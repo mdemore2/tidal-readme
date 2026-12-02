@@ -31,15 +31,15 @@ Get these using `init_auth.py`:
 
 ### Last month
 
-![Last Month](https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokMmIyMWU0YzAvODU5Zi80NjQ4L2JkZDMvZTQwMWM1YTRjMWY1IhBNeSBNb3N0IExpc3RlbmVkIgdPQ1RPQkVSKgcjQ0JBREZGMAQ?token=339fd50ac780066e9a9b136eec12e655b742b814)
+![Last Month](https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokMjg3MTEzNDIvNzQ0Yi80NzA1L2FjMzQvZDdjMTY1YTc1YTE1IhBNeSBNb3N0IExpc3RlbmVkIghOT1ZFTUJFUioHI0E4RjdDMjAE?token=fe4b8f621d58f7a25270fd5cded9a6a196c07e02)
 
 | Track | Artist |
 | :-: | :-: |
-| Listen2me | Foxwarren |
-| After The Earthquake | Alvvays |
-| Marianne | Fontaines D.C. |
-| Javelin | Kevin Morby |
-| You Think You Know | Ligeia |
+| Metal | The Beths |
+| Can I Mend It? | Buck Meek |
+| I CARE | Turnstile |
+| pokemon | Wet Leg |
+| Townies | Wednesday |
 
 
 ### Last year
